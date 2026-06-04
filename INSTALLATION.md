@@ -19,10 +19,6 @@ Edit main config file:
 sudo nano /etc/turnserver.conf
 ```
 
-```bash
-sudo nano /etc/turnserver.conf
-```
-
 Add or update the following basic config:
 ###
 ```bash
